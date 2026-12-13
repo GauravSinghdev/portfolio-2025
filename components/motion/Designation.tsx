@@ -9,7 +9,7 @@ export default function Designation() {
   const items = [
     "Software Engineer",
     "Software Developer",
-    "Web Developer",
+    "Salesforce Developer",
     "Gamer",
   ];
 
